@@ -1,0 +1,20 @@
+{
+  "name": "Rex",
+  "description": "Rex — golden retriever rescue dog from the Survival Series, red rescue vest and backpack. Survival Series, single-character, 100 editions only.",
+  "image": "https://raw.githubusercontent.com/CMacxo/chelsycreates-nfts/main/images/nft-survival-rex.webp",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Survival Series"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Rex"
+    },
+    {
+      "trait_type": "Editions",
+      "value": "100"
+    }
+  ],
+  "external_url": "https://rarible.com/"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Maya Chen",
+  "description": "Maya Chen — paramedic from the Survival Series, red first-aid jacket and first-aid kit. Survival Series, single-character, 100 editions only.",
+  "image": "https://raw.githubusercontent.com/CMacxo/chelsycreates-nfts/main/images/nft-survival-maya-chen.webp",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Survival Series"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Maya Chen"
+    },
+    {
+      "trait_type": "Editions",
+      "value": "100"
+    }
+  ],
+  "external_url": "https://rarible.com/"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Deacon",
+  "description": "Deacon — retired firefighter from the Survival Series, grey beard and red flannel shirt. Survival Series, single-character, 100 editions only.",
+  "image": "https://raw.githubusercontent.com/CMacxo/chelsycreates-nfts/main/images/nft-survival-deacon.webp",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Survival Series"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Deacon"
+    },
+    {
+      "trait_type": "Editions",
+      "value": "100"
+    }
+  ],
+  "external_url": "https://rarible.com/"
+}

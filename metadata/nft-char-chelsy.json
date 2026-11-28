@@ -1,0 +1,20 @@
+{
+  "name": "Chelsy",
+  "description": "Chelsy playing herself, from Karl & Chelsy Version 3. Single-character comic hero, 100 editions only.",
+  "image": "https://raw.githubusercontent.com/CMacxo/chelsycreates-nfts/main/images/nft-char-chelsy.webp",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "ChelsyCreates"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Chelsy"
+    },
+    {
+      "trait_type": "Editions",
+      "value": "100"
+    }
+  ],
+  "external_url": "https://rarible.com/"
+}

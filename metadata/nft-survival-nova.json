@@ -1,0 +1,20 @@
+{
+  "name": "Nova",
+  "description": "Nova — small white and teal robot guide from the Survival Series, holding a lantern. Survival Series, single-character, 100 editions only.",
+  "image": "https://raw.githubusercontent.com/CMacxo/chelsycreates-nfts/main/images/nft-survival-nova.webp",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Survival Series"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Nova"
+    },
+    {
+      "trait_type": "Editions",
+      "value": "100"
+    }
+  ],
+  "external_url": "https://rarible.com/"
+}

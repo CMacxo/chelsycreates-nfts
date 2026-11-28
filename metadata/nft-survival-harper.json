@@ -1,0 +1,20 @@
+{
+  "name": "Harper",
+  "description": "Harper — friendly outdoor guide from the Survival Series, long auburn braid and teal outdoor jacket. Survival Series, single-character, 100 editions only.",
+  "image": "https://raw.githubusercontent.com/CMacxo/chelsycreates-nfts/main/images/nft-survival-harper.webp",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Survival Series"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Harper"
+    },
+    {
+      "trait_type": "Editions",
+      "value": "100"
+    }
+  ],
+  "external_url": "https://rarible.com/"
+}

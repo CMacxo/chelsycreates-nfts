@@ -1,0 +1,20 @@
+{
+  "name": "Ruby (Oddities)",
+  "description": "Ruby, deadpan clipboard assistant at the Oddities Museum, Vera's partner (renamed from Nina) — distinct from History Ruby. Single-character comic hero, 100 editions only.",
+  "image": "https://raw.githubusercontent.com/CMacxo/chelsycreates-nfts/main/images/nft-char-ruby-oddities.webp",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "ChelsyCreates"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Ruby (Oddities)"
+    },
+    {
+      "trait_type": "Editions",
+      "value": "100"
+    }
+  ],
+  "external_url": "https://rarible.com/"
+}

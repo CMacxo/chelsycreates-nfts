@@ -1,0 +1,20 @@
+{
+  "name": "Mick Savage",
+  "description": "Mick Savage, Ontario ex-warehouse stand-up comedian. Single-character comic hero, 100 editions only.",
+  "image": "https://raw.githubusercontent.com/CMacxo/chelsycreates-nfts/main/images/nft-char-mick-savage.webp",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "ChelsyCreates"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Mick Savage"
+    },
+    {
+      "trait_type": "Editions",
+      "value": "100"
+    }
+  ],
+  "external_url": "https://rarible.com/"
+}

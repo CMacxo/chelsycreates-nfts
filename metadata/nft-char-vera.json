@@ -1,0 +1,20 @@
+{
+  "name": "Vera",
+  "description": "Vera, goth host of the Oddities Museum (NO WAY THAT IS REAL). Single-character comic hero, 100 editions only.",
+  "image": "https://raw.githubusercontent.com/CMacxo/chelsycreates-nfts/main/images/nft-char-vera.webp",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "ChelsyCreates"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Vera"
+    },
+    {
+      "trait_type": "Editions",
+      "value": "100"
+    }
+  ],
+  "external_url": "https://rarible.com/"
+}

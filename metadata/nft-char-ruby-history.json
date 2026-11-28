@@ -1,0 +1,20 @@
+{
+  "name": "Ruby (History)",
+  "description": "Ruby, host from History Facts — distinct from Oddities Ruby. Single-character comic hero, 100 editions only.",
+  "image": "https://raw.githubusercontent.com/CMacxo/chelsycreates-nfts/main/images/nft-char-ruby-history.webp",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "ChelsyCreates"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Ruby (History)"
+    },
+    {
+      "trait_type": "Editions",
+      "value": "100"
+    }
+  ],
+  "external_url": "https://rarible.com/"
+}
